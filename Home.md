@@ -35,6 +35,9 @@ Er is geen hiërarchische order in de `<h>` elementen. Er is een `<h4>` en een `
 
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 12" src="https://github.com/user-attachments/assets/598bac04-adf1-43f3-a270-cdf18010423a" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 36" src="https://github.com/user-attachments/assets/8cd52414-2845-48e4-870c-7e2c1311098a" />
+
+Je kan door de website heen tabben. Er is ook een focus te zien waar je bent.
+
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 57" src="https://github.com/user-attachments/assets/c9cbbb38-cf6a-49f1-a797-be77c8c4c758" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 17 23" src="https://github.com/user-attachments/assets/fcf4fa0d-a58f-4849-a37e-14b87d38de24" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 18 10" src="https://github.com/user-attachments/assets/2de7ca80-91d2-487c-b3b3-45e21a11aceb" />
