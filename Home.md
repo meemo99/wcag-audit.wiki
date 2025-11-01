@@ -64,7 +64,7 @@ In de CSS wordt er niet veel gebruik gemaakt van de tabindex, JavaScript wel.
 Door gebruik te maken can de Google Chrome DevTools heb ik de ARIA-attributes kunnen vinden. Er wordt vooral gebruik gemaakt van role:, aria-label en aria-hidden.
 
 
-##Screenreader
+## Screenreader
 
 
 https://github.com/user-attachments/assets/284d6aaa-f96b-49eb-a365-cf84eed362e3
