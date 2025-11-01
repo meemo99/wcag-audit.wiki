@@ -41,7 +41,16 @@ Je kan door de website heen tabben. Er is ook een focus te zien waar je bent. He
 
 <img width="2886" height="1557" alt="image" src="https://github.com/user-attachments/assets/9ea0d2b1-9e26-427f-82e5-06b7f283d354" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 57" src="https://github.com/user-attachments/assets/c9cbbb38-cf6a-49f1-a797-be77c8c4c758" />
+
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 17 23" src="https://github.com/user-attachments/assets/fcf4fa0d-a58f-4849-a37e-14b87d38de24" />
+
+<img width="1006" height="601" alt="Scherm­afbeelding 2025-11-01 om 23 23 18" src="https://github.com/user-attachments/assets/7dfb94f4-d141-476c-aed2-e9ad14f6eb12" />
+
+Bovenaan de site volgt de tab een logische volgorde(van links naar rechts), maar als je naar beneden gaat verspringt ie naar een element in het midden.
+
+<img width="1006" height="601" alt="Scherm­afbeelding 2025-11-01 om 23 25 44" src="https://github.com/user-attachments/assets/73ea9784-8c3b-4463-a58e-ec43b7c1160f" />
+
+
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 18 10" src="https://github.com/user-attachments/assets/2de7ca80-91d2-487c-b3b3-45e21a11aceb" />
 
 https://github.com/user-attachments/assets/b7937f9d-a305-492b-84c5-6902b90a62ee
@@ -52,7 +61,7 @@ Door gebruik te maken van de SHIFT+TAB toetsen kan je terug tabben.
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 19 53" src="https://github.com/user-attachments/assets/6914d2dc-b2d1-4f35-9a8f-75d18f91ca9b" />
 <img width="247" height="88" alt="Scherm­afbeelding 2025-11-01 om 22 59 37" src="https://github.com/user-attachments/assets/120b319e-4cb1-4f70-a738-04b5945f6243" />
 
-Bij a-elements en buttons is er een :focus en een :hover aanwezig.
+Bij a-elements en buttons is er een :focus en een :hover aanwezig. Op eerste gezicht valt er niet te onderscheiden tussen buttons, links en non-interactive elements.
 
 ### Headings en Landmarks
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 25 18" src="https://github.com/user-attachments/assets/45ef5632-0235-4b1b-b7df-dd9f3a835f60" />
