@@ -32,6 +32,7 @@ Er is geen hiërarchische order in de `<h>` elementen. Er is een `<h4>` en een `
 
 
 ## Additional Items to check manually
+### Keyboard navigation
 
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 12" src="https://github.com/user-attachments/assets/598bac04-adf1-43f3-a270-cdf18010423a" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 36" src="https://github.com/user-attachments/assets/8cd52414-2845-48e4-870c-7e2c1311098a" />
@@ -52,6 +53,7 @@ Door gebruik te maken van de SHIFT+TAB toetsen kan je terug tabben.
 Ik heb niet kunnen vinden of dit mogelijk is op de site. Ik heb ook de code doorzocht, maar ook daar staat er niks in.
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 25 18" src="https://github.com/user-attachments/assets/45ef5632-0235-4b1b-b7df-dd9f3a835f60" />
 
+### Headings en Landmarks
 De site van ABC maakt gebruik van de Header, Nav, Footer en Form
 <img width="799" height="110" alt="Scherm­afbeelding 2025-10-13 om 14 25 35" src="https://github.com/user-attachments/assets/f695fbef-5d78-4f66-ad0f-4056650fadb6" />
 
@@ -64,7 +66,7 @@ In de CSS wordt er niet veel gebruik gemaakt van de tabindex, JavaScript wel.
 Door gebruik te maken can de Google Chrome DevTools heb ik de ARIA-attributes kunnen vinden. Er wordt vooral gebruik gemaakt van role:, aria-label en aria-hidden.
 
 
-## Screenreader
+### Screenreader
 
 
 https://github.com/user-attachments/assets/284d6aaa-f96b-49eb-a365-cf84eed362e3
