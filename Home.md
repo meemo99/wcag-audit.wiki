@@ -48,6 +48,7 @@ https://github.com/user-attachments/assets/b7937f9d-a305-492b-84c5-6902b90a62ee
 
 Door gebruik te maken van de SHIFT+TAB toetsen kan je terug tabben.
 
+### Interactive elements
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 19 53" src="https://github.com/user-attachments/assets/6914d2dc-b2d1-4f35-9a8f-75d18f91ca9b" />
 <img width="247" height="88" alt="Scherm­afbeelding 2025-11-01 om 22 59 37" src="https://github.com/user-attachments/assets/120b319e-4cb1-4f70-a738-04b5945f6243" />
 
