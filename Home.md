@@ -36,13 +36,37 @@ Er is geen hiërarchische order in de `<h>` elementen. Er is een `<h4>` en een `
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 12" src="https://github.com/user-attachments/assets/598bac04-adf1-43f3-a270-cdf18010423a" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 36" src="https://github.com/user-attachments/assets/8cd52414-2845-48e4-870c-7e2c1311098a" />
 
-Je kan door de website heen tabben. Er is ook een focus te zien waar je bent.
+Je kan door de website heen tabben. Er is ook een focus te zien waar je bent. Het contrast met de kleur van de header is niet heel groot, hij valt nu niet heel erg op.
 
+<img width="2886" height="1557" alt="image" src="https://github.com/user-attachments/assets/9ea0d2b1-9e26-427f-82e5-06b7f283d354" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 16 57" src="https://github.com/user-attachments/assets/c9cbbb38-cf6a-49f1-a797-be77c8c4c758" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 17 23" src="https://github.com/user-attachments/assets/fcf4fa0d-a58f-4849-a37e-14b87d38de24" />
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 18 10" src="https://github.com/user-attachments/assets/2de7ca80-91d2-487c-b3b3-45e21a11aceb" />
+
+https://github.com/user-attachments/assets/b7937f9d-a305-492b-84c5-6902b90a62ee
+
+Door gebruik te maken van de SHIFT+TAB toetsen kan je terug tabben.
+
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 19 53" src="https://github.com/user-attachments/assets/6914d2dc-b2d1-4f35-9a8f-75d18f91ca9b" />
+
+Ik heb niet kunnen vinden of dit mogelijk is op de site. Ik heb ook de code doorzocht, maar ook daar staat er niks in.
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 25 18" src="https://github.com/user-attachments/assets/45ef5632-0235-4b1b-b7df-dd9f3a835f60" />
+
+De site van ABC maakt gebruik van de Header, Nav, Footer en Form
 <img width="799" height="110" alt="Scherm­afbeelding 2025-10-13 om 14 25 35" src="https://github.com/user-attachments/assets/f695fbef-5d78-4f66-ad0f-4056650fadb6" />
+
+De login-dropdown is hidden van de keyboard nav en de screenreader.
 <img width="799" height="127" alt="Scherm­afbeelding 2025-10-13 om 14 25 52" src="https://github.com/user-attachments/assets/e172e5cf-bac0-486f-8460-6e611039f3bb" />
+
+In de CSS wordt er niet veel gebruik gemaakt van de tabindex, JavaScript wel.
 <img width="796" height="111" alt="Scherm­afbeelding 2025-10-13 om 14 26 17" src="https://github.com/user-attachments/assets/14c302e6-5424-4825-94fd-8546a540764d" />
+
+Door gebruik te maken can de Google Chrome DevTools heb ik de ARIA-attributes kunnen vinden. Er wordt vooral gebruik gemaakt van role:, aria-label en aria-hidden.
+
+
+##Screenreader
+
+
+https://github.com/user-attachments/assets/284d6aaa-f96b-49eb-a365-cf84eed362e3
+
+
