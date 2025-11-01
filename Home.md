@@ -49,11 +49,14 @@ https://github.com/user-attachments/assets/b7937f9d-a305-492b-84c5-6902b90a62ee
 Door gebruik te maken van de SHIFT+TAB toetsen kan je terug tabben.
 
 <img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 19 53" src="https://github.com/user-attachments/assets/6914d2dc-b2d1-4f35-9a8f-75d18f91ca9b" />
+<img width="247" height="88" alt="Scherm­afbeelding 2025-11-01 om 22 59 37" src="https://github.com/user-attachments/assets/120b319e-4cb1-4f70-a738-04b5945f6243" />
 
-Ik heb niet kunnen vinden of dit mogelijk is op de site. Ik heb ook de code doorzocht, maar ook daar staat er niks in.
-<img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 25 18" src="https://github.com/user-attachments/assets/45ef5632-0235-4b1b-b7df-dd9f3a835f60" />
+Bij a-elements en buttons is er een :focus en een :hover aanwezig.
 
 ### Headings en Landmarks
+<img width="799" height="125" alt="Scherm­afbeelding 2025-10-13 om 14 25 18" src="https://github.com/user-attachments/assets/45ef5632-0235-4b1b-b7df-dd9f3a835f60" />
+
+
 De site van ABC maakt gebruik van de Header, Nav, Footer en Form
 <img width="799" height="110" alt="Scherm­afbeelding 2025-10-13 om 14 25 35" src="https://github.com/user-attachments/assets/f695fbef-5d78-4f66-ad0f-4056650fadb6" />
 
